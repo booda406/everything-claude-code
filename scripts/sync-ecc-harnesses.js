@@ -6,9 +6,9 @@
  *
  * Usage:
  *   node scripts/sync-ecc-harnesses.js
- *   node scripts/sync-ecc-harnesses.js --agent ui-ux-designer --skill ui-ux-pro-max
- *   node scripts/sync-ecc-harnesses.js --skill ui-ux-pro-max --dry-run
- *   node scripts/sync-ecc-harnesses.js --project "$PWD" --skill ui-ux-pro-max
+ *   node scripts/sync-ecc-harnesses.js --agent planner --skill tdd-workflow
+ *   node scripts/sync-ecc-harnesses.js --skill tdd-workflow --dry-run
+ *   node scripts/sync-ecc-harnesses.js --project "$PWD" --skill tdd-workflow
  */
 
 'use strict';
@@ -37,7 +37,7 @@ function parseArgs(argv) {
     else if (a === '--agent' || a === '--only-agent') {
       const v = argv[i + 1];
       if (!v || v.startsWith('--')) {
-        throw new Error(`${a} requires an agent basename (e.g. ui-ux-designer or ui-ux-designer.md)`);
+        throw new Error(`${a} requires an agent basename (e.g. planner or planner.md)`);
       }
       if (out.agentFilter === null) out.agentFilter = [];
       const base = v.endsWith('.md') ? v : `${v}.md`;
@@ -96,9 +96,9 @@ Defaults:
 
 Examples:
   node scripts/sync-ecc-harnesses.js
-  node scripts/sync-ecc-harnesses.js --agent ui-ux-designer --skill ui-ux-pro-max
-  node scripts/sync-ecc-harnesses.js --skill ui-ux-pro-max
-  node scripts/sync-ecc-harnesses.js --project . --skill ui-ux-pro-max
+  node scripts/sync-ecc-harnesses.js --agent planner --skill tdd-workflow
+  node scripts/sync-ecc-harnesses.js --skill tdd-workflow
+  node scripts/sync-ecc-harnesses.js --project . --skill tdd-workflow
 `;
 }
 

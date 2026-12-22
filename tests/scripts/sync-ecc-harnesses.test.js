@@ -42,8 +42,8 @@ function runTests() {
   })) passed++; else failed++;
 
   if (test('parseArgs --agent / --only-agent', () => {
-    const o = parseArgs(['node', 'x.js', '--agent', 'ui-ux-designer', '--only-agent', 'planner.md']);
-    assert.deepStrictEqual(o.agentFilter, ['ui-ux-designer.md', 'planner.md']);
+    const o = parseArgs(['node', 'x.js', '--agent', 'architect', '--only-agent', 'planner.md']);
+    assert.deepStrictEqual(o.agentFilter, ['architect.md', 'planner.md']);
   })) passed++; else failed++;
 
   if (test('parseArgs --skill twice', () => {
@@ -60,7 +60,7 @@ function runTests() {
   if (test('listSkillDirs finds dirs with SKILL.md', () => {
     const repoRoot = path.join(__dirname, '../..');
     const names = listSkillDirs(path.join(repoRoot, 'skills'));
-    assert.ok(names.includes('ui-ux-pro-max'), 'should include ui-ux-pro-max');
+    assert.ok(names.includes('tdd-workflow'), 'should include tdd-workflow');
   })) passed++; else failed++;
 
   if (test('syncForRoots copies agents to temp home', () => {
@@ -74,7 +74,7 @@ function runTests() {
       m => logs.push(m)
     );
     const agentFiles = fs.readdirSync(path.join(tmp, 'agents')).filter(f => f.endsWith('.md'));
-    assert.ok(agentFiles.includes('ui-ux-designer.md'));
+    assert.ok(agentFiles.includes('architect.md'));
     assert.ok(agentFiles.includes('planner.md'));
     fs.rmSync(tmp, { recursive: true, force: true });
   })) passed++; else failed++;
@@ -84,12 +84,12 @@ function runTests() {
     const repoRoot = path.join(__dirname, '../..');
     syncForRoots(
       repoRoot,
-      { dryRun: false, agents: false, agentFilter: null, skills: ['ui-ux-pro-max'], allSkills: false },
+      { dryRun: false, agents: false, agentFilter: null, skills: ['skill-stocktake'], allSkills: false },
       [tmp],
       () => {}
     );
-    assert.ok(fs.existsSync(path.join(tmp, 'skills', 'ui-ux-pro-max', 'SKILL.md')));
-    assert.ok(fs.existsSync(path.join(tmp, 'skills', 'ui-ux-pro-max', 'scripts', 'search.py')));
+    assert.ok(fs.existsSync(path.join(tmp, 'skills', 'skill-stocktake', 'SKILL.md')));
+    assert.ok(fs.existsSync(path.join(tmp, 'skills', 'skill-stocktake', 'scripts', 'scan.sh')));
     fs.rmSync(tmp, { recursive: true, force: true });
   })) passed++; else failed++;
 
