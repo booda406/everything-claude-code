@@ -23,7 +23,6 @@ This overlay describes **30** agent roles after `ecc-prune` removes unused langu
 |-------|---------|-------------|
 | planner | Implementation planning | Complex features, refactoring |
 | architect | System design and scalability | Architectural decisions |
-| ui-ux-designer | UX planning, IA, design-system direction, heuristic and a11y review | New or redesigned UI, unclear UX, pre-launch UI polish, structured handoff to eng |
 | tdd-guide | Test-driven development | New features, bug fixes |
 | code-reviewer | Code quality and maintainability | After writing/modifying code |
 | security-reviewer | Vulnerability detection | Before commits, sensitive code |
@@ -48,7 +47,6 @@ This overlay describes **30** agent roles after `ecc-prune` removes unused langu
 Use agents proactively without user prompt:
 
 - Complex feature requests → **planner**
-- Significant UI/UX uncertainty (flows, IA, design system, accessibility) → **ui-ux-designer**
 - Code just written/modified → **code-reviewer**
 - Bug fix or new feature → **tdd-guide**
 - Architectural decision → **architect**

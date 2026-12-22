@@ -209,7 +209,7 @@ npx ecc-install typescript
 /plugin list everything-claude-code@everything-claude-code
 ```
 
-**搞定！** 你现在可以使用 39 个智能体、165 项技能和 78 个命令了。
+**搞定！** 你现在可以使用 38 个智能体、157 项技能和 72 个命令了。
 
 ***
 
@@ -1094,9 +1094,9 @@ opencode
 
 | 功能特性 | Claude Code | OpenCode | 状态 |
 |---------|-------------|----------|--------|
-| 智能体 | PASS: 39 个 | PASS: 12 个 | **Claude Code 领先** |
-| 命令 | PASS: 78 个 | PASS: 31 个 | **Claude Code 领先** |
-| 技能 | PASS: 165 项 | PASS: 37 项 | **Claude Code 领先** |
+| 智能体 | PASS: 38 个 | PASS: 12 个 | **Claude Code 领先** |
+| 命令 | PASS: 72 个 | PASS: 31 个 | **Claude Code 领先** |
+| 技能 | PASS: 157 项 | PASS: 37 项 | **Claude Code 领先** |
 | 钩子 | PASS: 8 种事件类型 | PASS: 11 种事件 | **OpenCode 更多！** |
 | 规则 | PASS: 29 条 | PASS: 13 条指令 | **Claude Code 领先** |
 | MCP 服务器 | PASS: 14 个 | PASS: 完整 | **完全对等** |
@@ -1206,9 +1206,9 @@ ECC 是**第一个最大化利用每个主要 AI 编码工具的插件**。以�
 
 | 功能特性 | Claude Code | Cursor IDE | Codex CLI | OpenCode |
 |---------|------------|------------|-----------|----------|
-| **智能体** | 39 | 共享 (AGENTS.md) | 共享 (AGENTS.md) | 12 |
-| **命令** | 78 | 共享 | 基于指令 | 31 |
-| **技能** | 165 | 共享 | 10 (原生格式) | 37 |
+| **智能体** | 38 | 共享 (AGENTS.md) | 共享 (AGENTS.md) | 12 |
+| **命令** | 72 | 共享 | 基于指令 | 31 |
+| **技能** | 157 | 共享 | 10 (原生格式) | 37 |
 | **钩子事件** | 8 种类型 | 15 种类型 | 暂无 | 11 种类型 |
 | **钩子脚本** | 20+ 个脚本 | 16 个脚本 (DRY 适配器) | N/A | 插件钩子 |
 | **规则** | 34 (通用 + 语言) | 34 (YAML 前页) | 基于指令 | 13 条指令 |
